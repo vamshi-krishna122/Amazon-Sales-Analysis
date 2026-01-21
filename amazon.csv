@@ -1,0 +1,683 @@
+OrderID,OrderDate,Product,Category,Price,Quantity,TotalSales,CustomerName,CustomerLocation,PaymentMethod,Status
+ORD0001,14-03-2025,Running Shoes,Footwear,60,3,180,Emma Clark,New York,Debit Card,Cancelled
+ORD0002,20-03-2025,Headphones,Electronics,100,4,400,Emily Johnson,San Francisco,Debit Card,Pending
+ORD0003,15-02-2025,Running Shoes,Footwear,60,2,120,John Doe,Denver,Amazon Pay,Cancelled
+ORD0004,19-02-2025,Running Shoes,Footwear,60,3,180,Olivia Wilson,Dallas,Credit Card,Pending
+ORD0005,10-03-2025,Smartwatch,Electronics,150,3,450,Emma Clark,New York,Debit Card,Pending
+ORD0006,14-03-2025,T-Shirt,Clothing,20,1,20,John Doe,Dallas,Credit Card,Pending
+ORD0007,18-03-2025,Smartwatch,Electronics,150,4,600,Emma Clark,Houston,PayPal,Completed
+ORD0008,02-03-2025,Smartphone,Electronics,500,1,500,Sophia Miller,Miami,PayPal,Completed
+ORD0009,08-03-2025,T-Shirt,Clothing,20,3,60,Sophia Miller,Boston,PayPal,Completed
+ORD0010,12-03-25,Smartphone,Electronics,500,1,500,Emily Johnson,San Francisco,Credit Card,Cancelled
+ORD0011,17-02-25,Book,Books,15,2,30,David Lee,Boston,Amazon Pay,Pending
+ORD0012,13-03-25,Jeans,Clothing,40,4,160,Michael Brown,Dallas,Credit Card,Completed
+ORD0013,01-03-25,Laptop,Electronics,800,2,1600,Daniel Harris,San Francisco,Gift Card,Pending
+ORD0014,04-03-25,Washing Machine,Home Appliances,600,3,1800,Michael Brown,Miami,Credit Card,Cancelled
+ORD0015,20-02-25,Smartwatch,Electronics,150,4,600,John Doe,Seattle,Credit Card,Completed
+ORD0016,26-02-25,Refrigerator,Home Appliances,1200,1,1200,John Doe,Boston,Credit Card,Cancelled
+ORD0017,01-04-25,T-Shirt,Clothing,20,1,20,Emma Clark,New York,Amazon Pay,Completed
+ORD0018,10-02-25,Smartphone,Electronics,500,2,1000,Michael Brown,Los Angeles,Amazon Pay,Completed
+ORD0019,22-03-25,Running Shoes,Footwear,60,3,180,Olivia Wilson,Houston,Credit Card,Completed
+ORD0020,07-03-25,Headphones,Electronics,100,4,400,Olivia Wilson,Seattle,Debit Card,Pending
+ORD0021,05-02-25,Headphones,Electronics,100,3,300,Chris White,Miami,Debit Card,Cancelled
+ORD0022,07-03-25,Refrigerator,Home Appliances,1200,4,4800,Olivia Wilson,Houston,Credit Card,Pending
+ORD0023,23-02-25,Book,Books,15,1,15,Emma Clark,Houston,Credit Card,Pending
+ORD0024,24-03-25,Refrigerator,Home Appliances,1200,3,3600,Chris White,Dallas,Credit Card,Cancelled
+ORD0025,02-03-25,Book,Books,15,5,75,Sophia Miller,Seattle,Amazon Pay,Completed
+ORD0026,14-02-25,Washing Machine,Home Appliances,600,1,600,Olivia Wilson,Boston,Debit Card,Cancelled
+ORD0027,07-02-25,T-Shirt,Clothing,20,1,20,Daniel Harris,New York,Amazon Pay,Pending
+ORD0028,03-02-25,Headphones,Electronics,100,1,100,Jane Smith,Chicago,Amazon Pay,Completed
+ORD0029,12-02-25,Smartphone,Electronics,500,1,500,Sophia Miller,Denver,Credit Card,Cancelled
+ORD0030,10-02-25,Washing Machine,Home Appliances,600,3,1800,Emily Johnson,Dallas,Gift Card,Cancelled
+ORD0031,24-03-25,Smartphone,Electronics,500,1,500,John Doe,Houston,Gift Card,Pending
+ORD0032,10-03-25,Smartphone,Electronics,500,4,2000,Michael Brown,Seattle,PayPal,Pending
+ORD0033,04-02-25,Book,Books,15,1,15,Olivia Wilson,New York,Debit Card,Cancelled
+ORD0034,02-04-25,T-Shirt,Clothing,20,5,100,Jane Smith,New York,Credit Card,Pending
+ORD0035,02-04-25,Laptop,Electronics,800,3,2400,Emma Clark,Denver,Amazon Pay,Completed
+ORD0036,09-02-25,Refrigerator,Home Appliances,1200,2,2400,Sophia Miller,Boston,PayPal,Cancelled
+ORD0037,16-02-25,Headphones,Electronics,100,3,300,Michael Brown,New York,Debit Card,Cancelled
+ORD0038,26-03-25,Laptop,Electronics,800,3,2400,Olivia Wilson,Chicago,Amazon Pay,Completed
+ORD0039,02-03-25,Laptop,Electronics,800,2,1600,Olivia Wilson,San Francisco,PayPal,Completed
+ORD0040,26-03-25,Smartwatch,Electronics,150,1,150,Emily Johnson,Seattle,Gift Card,Pending
+ORD0041,20-02-25,Book,Books,15,1,15,Jane Smith,Miami,Credit Card,Cancelled
+ORD0042,17-03-25,Headphones,Electronics,100,3,300,Jane Smith,Chicago,Amazon Pay,Cancelled
+ORD0043,08-02-25,T-Shirt,Clothing,20,4,80,Jane Smith,Denver,Credit Card,Pending
+ORD0044,24-03-25,Smartwatch,Electronics,150,1,150,Chris White,Houston,Debit Card,Pending
+ORD0045,15-03-25,Refrigerator,Home Appliances,1200,3,3600,Daniel Harris,New York,Credit Card,Pending
+ORD0046,06-03-25,Running Shoes,Footwear,60,2,120,David Lee,Houston,Debit Card,Cancelled
+ORD0047,26-03-25,T-Shirt,Clothing,20,2,40,Chris White,Miami,Gift Card,Cancelled
+ORD0048,11-02-25,T-Shirt,Clothing,20,5,100,Jane Smith,Denver,Amazon Pay,Completed
+ORD0049,18-02-25,Smartphone,Electronics,500,4,2000,Emma Clark,Chicago,Debit Card,Completed
+ORD0050,14-03-25,Jeans,Clothing,40,3,120,John Doe,Boston,Gift Card,Completed
+ORD0051,19-02-25,Book,Books,15,1,15,Emma Clark,Houston,Gift Card,Cancelled
+ORD0052,24-02-25,Laptop,Electronics,800,3,2400,John Doe,San Francisco,Credit Card,Pending
+ORD0053,24-03-25,Running Shoes,Footwear,60,4,240,Emily Johnson,Los Angeles,PayPal,Completed
+ORD0054,15-03-25,Smartwatch,Electronics,150,3,450,David Lee,Boston,Gift Card,Pending
+ORD0055,15-03-25,Jeans,Clothing,40,2,80,Sophia Miller,Dallas,PayPal,Completed
+ORD0056,19-03-25,Smartwatch,Electronics,150,2,300,Emma Clark,Dallas,Credit Card,Completed
+ORD0057,15-03-25,Smartphone,Electronics,500,1,500,Jane Smith,Los Angeles,Debit Card,Cancelled
+ORD0058,13-03-25,Smartphone,Electronics,500,1,500,Jane Smith,Chicago,PayPal,Cancelled
+ORD0059,01-04-25,Smartwatch,Electronics,150,2,300,Daniel Harris,Dallas,Credit Card,Cancelled
+ORD0060,12-03-25,Book,Books,15,5,75,Jane Smith,Dallas,Credit Card,Pending
+ORD0061,11-03-25,Refrigerator,Home Appliances,1200,1,1200,Jane Smith,New York,PayPal,Cancelled
+ORD0062,10-02-25,Laptop,Electronics,800,5,4000,Olivia Wilson,San Francisco,PayPal,Completed
+ORD0063,30-03-25,Smartphone,Electronics,500,5,2500,Emma Clark,Miami,Gift Card,Completed
+ORD0064,13-02-25,Refrigerator,Home Appliances,1200,4,4800,Emily Johnson,Denver,PayPal,Pending
+ORD0065,16-03-25,Book,Books,15,3,45,Emma Clark,San Francisco,Amazon Pay,Pending
+ORD0066,14-03-25,Smartwatch,Electronics,150,2,300,Michael Brown,Denver,PayPal,Pending
+ORD0067,31-03-25,Headphones,Electronics,100,3,300,Chris White,New York,Debit Card,Pending
+ORD0068,23-02-25,Headphones,Electronics,100,1,100,David Lee,Houston,Debit Card,Cancelled
+ORD0069,25-02-25,Refrigerator,Home Appliances,1200,4,4800,David Lee,Boston,Gift Card,Pending
+ORD0070,10-03-25,Book,Books,15,1,15,Emily Johnson,Boston,Credit Card,Completed
+ORD0071,16-03-25,Smartwatch,Electronics,150,5,750,John Doe,Denver,Credit Card,Pending
+ORD0072,07-03-25,Laptop,Electronics,800,3,2400,Daniel Harris,Houston,Credit Card,Pending
+ORD0073,20-02-25,Smartphone,Electronics,500,5,2500,Emily Johnson,Miami,Credit Card,Cancelled
+ORD0074,25-03-25,Refrigerator,Home Appliances,1200,4,4800,Jane Smith,Dallas,Gift Card,Cancelled
+ORD0075,26-02-25,Headphones,Electronics,100,2,200,Daniel Harris,Boston,PayPal,Pending
+ORD0076,24-02-25,Washing Machine,Home Appliances,600,1,600,Jane Smith,Dallas,Amazon Pay,Completed
+ORD0077,20-03-25,Headphones,Electronics,100,2,200,Daniel Harris,Houston,Credit Card,Completed
+ORD0078,18-03-25,Smartwatch,Electronics,150,2,300,Emma Clark,Los Angeles,Gift Card,Cancelled
+ORD0079,09-03-25,Running Shoes,Footwear,60,2,120,Emily Johnson,Denver,Gift Card,Cancelled
+ORD0080,23-02-25,Running Shoes,Footwear,60,4,240,Sophia Miller,San Francisco,Debit Card,Pending
+ORD0081,26-02-25,Headphones,Electronics,100,3,300,Michael Brown,Chicago,PayPal,Cancelled
+ORD0082,24-02-25,Smartphone,Electronics,500,3,1500,Jane Smith,Seattle,Debit Card,Cancelled
+ORD0083,28-02-25,Washing Machine,Home Appliances,600,4,2400,Emma Clark,Houston,Gift Card,Cancelled
+ORD0084,14-02-25,T-Shirt,Clothing,20,5,100,Olivia Wilson,Boston,PayPal,Completed
+ORD0085,06-02-25,Smartphone,Electronics,500,5,2500,Michael Brown,Houston,PayPal,Completed
+ORD0086,25-02-25,Smartwatch,Electronics,150,5,750,Jane Smith,Dallas,PayPal,Cancelled
+ORD0087,13-03-25,Running Shoes,Footwear,60,5,300,Emma Clark,Miami,Debit Card,Completed
+ORD0088,06-02-25,Refrigerator,Home Appliances,1200,2,2400,Chris White,Seattle,Debit Card,Pending
+ORD0089,26-03-25,Running Shoes,Footwear,60,5,300,Emma Clark,Los Angeles,Credit Card,Cancelled
+ORD0090,24-03-25,Smartwatch,Electronics,150,5,750,Emily Johnson,Houston,Amazon Pay,Completed
+ORD0091,03-02-25,Laptop,Electronics,800,4,3200,Daniel Harris,Houston,Gift Card,Pending
+ORD0092,15-03-25,Smartphone,Electronics,500,2,1000,Olivia Wilson,Boston,PayPal,Cancelled
+ORD0093,06-03-25,Refrigerator,Home Appliances,1200,5,6000,David Lee,Denver,PayPal,Cancelled
+ORD0094,25-03-25,Jeans,Clothing,40,5,200,Daniel Harris,Seattle,Credit Card,Cancelled
+ORD0095,17-02-25,Smartwatch,Electronics,150,4,600,Chris White,New York,Debit Card,Cancelled
+ORD0096,30-03-25,Smartwatch,Electronics,150,3,450,Jane Smith,New York,Amazon Pay,Completed
+ORD0097,25-03-25,Book,Books,15,5,75,Olivia Wilson,Chicago,Amazon Pay,Pending
+ORD0098,14-02-25,Smartwatch,Electronics,150,2,300,Chris White,Miami,PayPal,Pending
+ORD0099,18-02-25,Washing Machine,Home Appliances,600,5,3000,Michael Brown,Seattle,Debit Card,Completed
+ORD0100,13-02-25,Running Shoes,Footwear,60,1,60,Jane Smith,Houston,Gift Card,Cancelled
+ORD0101,20-02-25,Book,Books,15,5,75,John Doe,Denver,PayPal,Pending
+ORD0102,28-02-25,Smartphone,Electronics,500,2,1000,David Lee,Boston,PayPal,Pending
+ORD0103,14-03-25,T-Shirt,Clothing,20,2,40,Michael Brown,Chicago,PayPal,Pending
+ORD0104,22-02-25,Jeans,Clothing,40,5,200,Jane Smith,Dallas,Debit Card,Pending
+ORD0105,16-03-25,Jeans,Clothing,40,1,40,Jane Smith,Boston,Debit Card,Pending
+ORD0106,15-03-25,T-Shirt,Clothing,20,3,60,Olivia Wilson,Chicago,PayPal,Pending
+ORD0107,19-03-25,Jeans,Clothing,40,3,120,Olivia Wilson,Dallas,Credit Card,Cancelled
+ORD0108,16-03-25,Headphones,Electronics,100,2,200,Daniel Harris,Miami,PayPal,Pending
+ORD0109,17-03-25,Jeans,Clothing,40,5,200,Michael Brown,New York,PayPal,Completed
+ORD0110,18-02-25,Smartphone,Electronics,500,5,2500,Olivia Wilson,Dallas,Amazon Pay,Pending
+ORD0111,31-03-25,Laptop,Electronics,800,4,3200,Emma Clark,Los Angeles,Credit Card,Completed
+ORD0112,06-03-25,Washing Machine,Home Appliances,600,2,1200,David Lee,Dallas,Gift Card,Cancelled
+ORD0113,19-03-25,Book,Books,15,5,75,David Lee,San Francisco,Debit Card,Pending
+ORD0114,23-02-25,Running Shoes,Footwear,60,1,60,Emma Clark,Houston,Credit Card,Pending
+ORD0115,21-03-25,Running Shoes,Footwear,60,3,180,Olivia Wilson,Miami,Amazon Pay,Completed
+ORD0116,19-03-25,Laptop,Electronics,800,4,3200,Emma Clark,Los Angeles,Amazon Pay,Completed
+ORD0117,27-02-25,T-Shirt,Clothing,20,1,20,Daniel Harris,New York,Credit Card,Completed
+ORD0118,10-02-25,Headphones,Electronics,100,5,500,John Doe,Houston,Amazon Pay,Completed
+ORD0119,16-03-25,Smartphone,Electronics,500,2,1000,Chris White,Chicago,PayPal,Pending
+ORD0120,16-02-25,Laptop,Electronics,800,5,4000,Emily Johnson,Denver,PayPal,Completed
+ORD0121,18-02-25,Smartphone,Electronics,500,1,500,John Doe,Dallas,Gift Card,Pending
+ORD0122,28-03-25,Laptop,Electronics,800,3,2400,John Doe,Miami,Credit Card,Cancelled
+ORD0123,23-02-25,Book,Books,15,3,45,Chris White,Boston,Gift Card,Cancelled
+ORD0124,10-02-25,Book,Books,15,1,15,Emma Clark,Seattle,Gift Card,Pending
+ORD0125,23-02-25,Smartphone,Electronics,500,1,500,Emily Johnson,Denver,Amazon Pay,Completed
+ORD0126,04-02-25,Refrigerator,Home Appliances,1200,5,6000,Olivia Wilson,Chicago,Gift Card,Pending
+ORD0127,18-02-25,T-Shirt,Clothing,20,3,60,Emma Clark,Dallas,Debit Card,Completed
+ORD0128,23-03-25,Smartwatch,Electronics,150,2,300,Emily Johnson,Dallas,PayPal,Cancelled
+ORD0129,26-02-25,Jeans,Clothing,40,5,200,Emily Johnson,New York,Debit Card,Pending
+ORD0130,10-02-25,Smartwatch,Electronics,150,5,750,David Lee,Boston,PayPal,Completed
+ORD0131,26-02-25,Jeans,Clothing,40,2,80,Daniel Harris,Chicago,Credit Card,Pending
+ORD0132,07-03-25,Smartphone,Electronics,500,2,1000,Olivia Wilson,Chicago,Debit Card,Pending
+ORD0133,23-02-25,Laptop,Electronics,800,1,800,Emily Johnson,New York,Amazon Pay,Pending
+ORD0134,07-02-25,Smartphone,Electronics,500,5,2500,David Lee,Chicago,Gift Card,Pending
+ORD0135,10-02-25,T-Shirt,Clothing,20,1,20,Olivia Wilson,Miami,Credit Card,Pending
+ORD0136,11-02-25,Refrigerator,Home Appliances,1200,2,2400,Daniel Harris,San Francisco,PayPal,Cancelled
+ORD0137,20-03-25,Smartwatch,Electronics,150,3,450,Sophia Miller,San Francisco,Debit Card,Completed
+ORD0138,11-02-25,Smartwatch,Electronics,150,5,750,John Doe,Los Angeles,Credit Card,Cancelled
+ORD0139,18-03-25,Laptop,Electronics,800,2,1600,Michael Brown,Denver,PayPal,Cancelled
+ORD0140,19-03-25,Smartwatch,Electronics,150,2,300,Olivia Wilson,Miami,Debit Card,Completed
+ORD0141,21-03-25,Smartphone,Electronics,500,2,1000,John Doe,Miami,PayPal,Completed
+ORD0142,15-03-25,Smartphone,Electronics,500,3,1500,Sophia Miller,Miami,Gift Card,Completed
+ORD0143,31-03-25,Refrigerator,Home Appliances,1200,2,2400,Jane Smith,Dallas,PayPal,Cancelled
+ORD0144,27-02-25,Jeans,Clothing,40,2,80,Michael Brown,Los Angeles,Gift Card,Cancelled
+ORD0145,08-03-25,Smartwatch,Electronics,150,2,300,Michael Brown,Seattle,Debit Card,Cancelled
+ORD0146,25-03-25,Smartwatch,Electronics,150,2,300,Emma Clark,Boston,Debit Card,Completed
+ORD0147,05-02-25,Running Shoes,Footwear,60,5,300,Jane Smith,Dallas,PayPal,Pending
+ORD0148,06-02-25,Headphones,Electronics,100,4,400,Emily Johnson,Los Angeles,Amazon Pay,Cancelled
+ORD0149,20-03-25,Running Shoes,Footwear,60,3,180,Michael Brown,New York,Gift Card,Pending
+ORD0150,08-02-25,Book,Books,15,4,60,Daniel Harris,Chicago,Gift Card,Cancelled
+ORD0151,29-03-25,Washing Machine,Home Appliances,600,4,2400,Jane Smith,Los Angeles,Amazon Pay,Pending
+ORD0152,28-02-25,Smartwatch,Electronics,150,1,150,John Doe,Seattle,Gift Card,Completed
+ORD0153,23-02-25,Smartwatch,Electronics,150,5,750,Sophia Miller,San Francisco,PayPal,Pending
+ORD0154,01-03-25,Headphones,Electronics,100,2,200,John Doe,Denver,Debit Card,Completed
+ORD0155,05-02-25,Refrigerator,Home Appliances,1200,4,4800,Sophia Miller,Seattle,Credit Card,Pending
+ORD0156,16-03-25,Smartwatch,Electronics,150,4,600,Olivia Wilson,Miami,PayPal,Cancelled
+ORD0157,08-02-25,Smartphone,Electronics,500,3,1500,Sophia Miller,Denver,Credit Card,Pending
+ORD0158,24-02-25,Laptop,Electronics,800,3,2400,Chris White,Miami,Debit Card,Pending
+ORD0159,16-02-25,T-Shirt,Clothing,20,2,40,David Lee,Dallas,Gift Card,Cancelled
+ORD0160,06-02-25,Washing Machine,Home Appliances,600,3,1800,Olivia Wilson,Denver,Gift Card,Cancelled
+ORD0161,22-02-25,Headphones,Electronics,100,1,100,Emily Johnson,Los Angeles,Credit Card,Completed
+ORD0162,09-02-25,Smartphone,Electronics,500,2,1000,Olivia Wilson,Chicago,Credit Card,Completed
+ORD0163,20-02-25,Running Shoes,Footwear,60,2,120,Chris White,Houston,PayPal,Completed
+ORD0164,25-02-25,Smartwatch,Electronics,150,5,750,Michael Brown,Boston,Debit Card,Pending
+ORD0165,14-03-25,Book,Books,15,1,15,David Lee,New York,Amazon Pay,Pending
+ORD0166,30-03-25,Washing Machine,Home Appliances,600,4,2400,Chris White,Houston,Credit Card,Pending
+ORD0167,20-03-25,Refrigerator,Home Appliances,1200,2,2400,Olivia Wilson,Seattle,Credit Card,Completed
+ORD0168,24-03-25,Laptop,Electronics,800,5,4000,Michael Brown,Miami,Debit Card,Pending
+ORD0169,06-03-25,Refrigerator,Home Appliances,1200,2,2400,John Doe,Denver,PayPal,Completed
+ORD0170,28-02-25,Laptop,Electronics,800,1,800,Emma Clark,San Francisco,Gift Card,Pending
+ORD0171,28-02-25,Smartwatch,Electronics,150,2,300,Daniel Harris,Houston,PayPal,Completed
+ORD0172,12-03-25,Book,Books,15,1,15,David Lee,Miami,Debit Card,Cancelled
+ORD0173,28-02-25,Refrigerator,Home Appliances,1200,1,1200,Olivia Wilson,Seattle,PayPal,Completed
+ORD0174,13-03-25,Smartwatch,Electronics,150,2,300,David Lee,Chicago,Debit Card,Pending
+ORD0175,24-03-25,Jeans,Clothing,40,5,200,David Lee,New York,Debit Card,Cancelled
+ORD0176,27-03-25,Book,Books,15,1,15,Michael Brown,Boston,Amazon Pay,Completed
+ORD0177,14-03-25,Book,Books,15,5,75,David Lee,San Francisco,Credit Card,Pending
+ORD0178,06-02-25,Smartphone,Electronics,500,3,1500,Emily Johnson,Chicago,PayPal,Completed
+ORD0179,25-03-25,Jeans,Clothing,40,1,40,Olivia Wilson,Seattle,PayPal,Cancelled
+ORD0180,04-03-25,Refrigerator,Home Appliances,1200,3,3600,David Lee,Boston,Gift Card,Completed
+ORD0181,03-03-25,Running Shoes,Footwear,60,2,120,David Lee,Los Angeles,Debit Card,Cancelled
+ORD0182,02-04-25,T-Shirt,Clothing,20,5,100,Emma Clark,Denver,PayPal,Completed
+ORD0183,25-03-25,Washing Machine,Home Appliances,600,1,600,Emma Clark,Seattle,Debit Card,Pending
+ORD0184,17-02-25,Book,Books,15,5,75,Daniel Harris,Miami,Debit Card,Pending
+ORD0185,22-03-25,T-Shirt,Clothing,20,1,20,Chris White,Dallas,Debit Card,Completed
+ORD0186,02-03-25,Washing Machine,Home Appliances,600,4,2400,Michael Brown,New York,PayPal,Completed
+ORD0187,13-03-25,Laptop,Electronics,800,3,2400,John Doe,New York,PayPal,Pending
+ORD0188,14-02-25,Book,Books,15,1,15,John Doe,Boston,Amazon Pay,Completed
+ORD0189,10-02-25,Laptop,Electronics,800,3,2400,Jane Smith,Houston,Amazon Pay,Completed
+ORD0190,23-02-25,Running Shoes,Footwear,60,1,60,Sophia Miller,Houston,PayPal,Completed
+ORD0191,28-02-25,Jeans,Clothing,40,4,160,John Doe,Seattle,Amazon Pay,Pending
+ORD0192,31-03-25,Headphones,Electronics,100,3,300,Sophia Miller,Dallas,Gift Card,Pending
+ORD0193,30-03-25,Book,Books,15,5,75,David Lee,Chicago,Amazon Pay,Pending
+ORD0194,20-02-25,Jeans,Clothing,40,4,160,John Doe,San Francisco,Debit Card,Cancelled
+ORD0195,10-03-25,Smartphone,Electronics,500,3,1500,Olivia Wilson,Denver,Gift Card,Cancelled
+ORD0196,04-03-25,Headphones,Electronics,100,5,500,Daniel Harris,Seattle,Debit Card,Pending
+ORD0197,12-03-25,Running Shoes,Footwear,60,2,120,Michael Brown,Denver,Gift Card,Completed
+ORD0198,20-02-25,Laptop,Electronics,800,4,3200,Jane Smith,Seattle,Amazon Pay,Pending
+ORD0199,22-02-25,Smartphone,Electronics,500,3,1500,Chris White,Dallas,Credit Card,Completed
+ORD0200,10-02-25,Book,Books,15,2,30,Chris White,Los Angeles,Debit Card,Completed
+ORD0201,03-02-25,Book,Books,15,4,60,Michael Brown,San Francisco,Credit Card,Completed
+ORD0202,21-02-25,Smartphone,Electronics,500,2,1000,Daniel Harris,Miami,Credit Card,Cancelled
+ORD0203,21-02-25,Refrigerator,Home Appliances,1200,3,3600,John Doe,Dallas,Debit Card,Completed
+ORD0204,08-03-25,Running Shoes,Footwear,60,5,300,Jane Smith,Miami,Gift Card,Pending
+ORD0205,27-02-25,Headphones,Electronics,100,2,200,David Lee,Houston,PayPal,Completed
+ORD0206,12-02-25,Washing Machine,Home Appliances,600,5,3000,Emma Clark,Miami,Amazon Pay,Pending
+ORD0207,21-03-25,Washing Machine,Home Appliances,600,1,600,John Doe,Miami,Credit Card,Completed
+ORD0208,02-02-25,Refrigerator,Home Appliances,1200,3,3600,John Doe,Miami,PayPal,Completed
+ORD0209,29-03-25,Jeans,Clothing,40,5,200,Daniel Harris,Dallas,PayPal,Completed
+ORD0210,23-03-25,Laptop,Electronics,800,3,2400,Jane Smith,New York,PayPal,Completed
+ORD0211,13-03-25,Smartphone,Electronics,500,1,500,David Lee,Miami,Gift Card,Pending
+ORD0212,09-03-25,T-Shirt,Clothing,20,4,80,Emma Clark,Houston,Debit Card,Completed
+ORD0213,06-02-25,Laptop,Electronics,800,1,800,Jane Smith,Los Angeles,Amazon Pay,Cancelled
+ORD0214,18-02-25,Smartwatch,Electronics,150,5,750,Emily Johnson,Houston,Debit Card,Completed
+ORD0215,07-03-25,Running Shoes,Footwear,60,1,60,Emma Clark,Houston,PayPal,Completed
+ORD0216,26-03-25,Jeans,Clothing,40,2,80,Chris White,Chicago,Credit Card,Completed
+ORD0217,19-03-25,Running Shoes,Footwear,60,2,120,Emma Clark,Boston,Gift Card,Pending
+ORD0218,15-02-25,Headphones,Electronics,100,4,400,Daniel Harris,New York,Gift Card,Cancelled
+ORD0219,17-02-25,Headphones,Electronics,100,3,300,David Lee,Houston,PayPal,Cancelled
+ORD0220,10-02-25,Smartwatch,Electronics,150,3,450,Michael Brown,Denver,Debit Card,Completed
+ORD0221,28-02-25,Washing Machine,Home Appliances,600,2,1200,Emily Johnson,Chicago,Gift Card,Cancelled
+ORD0222,16-02-25,Washing Machine,Home Appliances,600,2,1200,Chris White,Seattle,PayPal,Cancelled
+ORD0223,24-03-25,Jeans,Clothing,40,2,80,David Lee,Denver,Amazon Pay,Cancelled
+ORD0224,18-03-25,Refrigerator,Home Appliances,1200,1,1200,Jane Smith,Miami,PayPal,Completed
+ORD0225,11-03-25,Jeans,Clothing,40,1,40,Sophia Miller,New York,Gift Card,Cancelled
+ORD0226,05-03-25,Running Shoes,Footwear,60,4,240,Chris White,Chicago,Amazon Pay,Completed
+ORD0227,02-04-25,Headphones,Electronics,100,5,500,Emma Clark,Miami,Amazon Pay,Cancelled
+ORD0228,12-02-25,Running Shoes,Footwear,60,1,60,David Lee,San Francisco,Credit Card,Pending
+ORD0229,21-03-25,Running Shoes,Footwear,60,3,180,Emma Clark,San Francisco,Credit Card,Pending
+ORD0230,31-03-25,Headphones,Electronics,100,4,400,Jane Smith,San Francisco,Amazon Pay,Pending
+ORD0231,16-02-25,Laptop,Electronics,800,5,4000,Jane Smith,Boston,Credit Card,Cancelled
+ORD0232,14-03-25,Refrigerator,Home Appliances,1200,3,3600,Emma Clark,Los Angeles,Credit Card,Completed
+ORD0233,20-02-25,Running Shoes,Footwear,60,1,60,David Lee,Boston,PayPal,Cancelled
+ORD0234,08-03-25,Book,Books,15,1,15,Jane Smith,Miami,Amazon Pay,Cancelled
+ORD0235,23-03-25,Refrigerator,Home Appliances,1200,1,1200,Daniel Harris,Dallas,PayPal,Completed
+ORD0236,05-03-25,Smartphone,Electronics,500,5,2500,John Doe,Boston,PayPal,Completed
+ORD0237,11-02-25,Headphones,Electronics,100,3,300,Michael Brown,Houston,Debit Card,Cancelled
+ORD0238,16-03-25,Headphones,Electronics,100,1,100,Olivia Wilson,Denver,PayPal,Completed
+ORD0239,22-03-25,Smartwatch,Electronics,150,5,750,Daniel Harris,Houston,Amazon Pay,Completed
+ORD0240,09-02-25,Smartwatch,Electronics,150,1,150,John Doe,Denver,Gift Card,Pending
+ORD0241,30-03-25,Smartphone,Electronics,500,4,2000,Olivia Wilson,New York,Credit Card,Pending
+ORD0243,05-03-25,Running Shoes,Footwear,60,2,120,Chris White,Houston,Amazon Pay,Completed
+ORD0244,06-02-25,Smartphone,Electronics,500,4,2000,Emma Clark,Houston,Credit Card,Completed
+ORD0245,04-02-25,Laptop,Electronics,800,1,800,Michael Brown,Los Angeles,Credit Card,Cancelled
+ORD0246,17-03-25,T-Shirt,Clothing,20,2,40,Daniel Harris,Miami,Debit Card,Cancelled
+ORD0247,30-03-25,Jeans,Clothing,40,1,40,Sophia Miller,Dallas,Debit Card,Cancelled
+ORD0248,05-03-25,T-Shirt,Clothing,20,2,40,Chris White,Denver,Debit Card,Cancelled
+ORD0249,08-03-25,Smartwatch,Electronics,150,3,450,Emily Johnson,New York,Debit Card,Cancelled
+ORD0250,19-02-25,Smartphone,Electronics,500,4,2000,Emily Johnson,Seattle,Amazon Pay,Completed
+ORD0240,09-02-25,Smartwatch,Electronics,150,1,150,John Doe,Denver,Gift Card,Pending
+ORD0241,30-03-25,Smartphone,Electronics,500,4,2000,Olivia Wilson,New York,Credit Card,Pending
+ORD0242,15-02-18,Jeans,Clothing,40,2,80,Emma Davis,Dallas,Debit Card,Completed
+ORD0251,12-12-18,Necklace,Accessories,120,1,120,James Miller,Miami,Credit Card,Pending
+ORD0252,08-06-19,Sofa,Home,800,1,800,Sophia Brown,Dallas,Gift Card,Completed
+ORD0253,15-11-20,Laptop,Electronics,1000,2,2000,Mia Davis,Los Angeles,Amazon Pay,Cancelled
+ORD0254,22-12-21,T-Shirt,Clothing,30,1,30,Lucas Wilson,Houston,Debit Card,Completed
+ORD0255,17-04-19,Blender,Home,70,3,210,Amelia Johnson,Chicago,Credit Card,Pending
+ORD0256,08-09-18,Smartphone,Electronics,600,2,1200,Ethan Smith,Phoenix,Debit Card,Completed
+ORD0257,21-01-23,Jeans,Clothing,45,2,90,Olivia Brown,Seattle,Amazon Pay,Cancelled
+ORD0258,15-05-22,Smartwatch,Electronics,180,1,180,Mason Davis,Dallas,Gift Card,Completed
+ORD0259,11-10-21,Necklace,Accessories,150,1,150,Ava Johnson,New York,Credit Card,Pending
+ORD0260,03-03-20,Sofa,Home,900,1,900,Liam Brown,Miami,Debit Card,Completed
+ORD0281,03-02-24,Laptop,Electronics,1150,1,1150,Isabella Hill,Atlanta,Credit Card,Completed
+ORD0282,18-06-25,T-Shirt,Clothing,28,5,140,Jacob Rivera,Boston,Debit Card,Pending
+ORD0283,12-09-20,Blender,Home,78,3,234,Olivia Cooper,Chicago,Amazon Pay,Completed
+ORD0284,07-03-19,Smartphone,Electronics,580,2,1160,Noah Turner,Denver,Gift Card,Cancelled
+ORD0285,29-11-22,Necklace,Accessories,145,1,145,Emma Parker,Houston,Credit Card,Completed
+ORD0286,14-08-23,Sofa,Home,870,1,870,Ava Evans,Los Angeles,Debit Card,Pending
+ORD0287,21-01-25,Smartwatch,Electronics,175,2,350,Mason Edwards,New York,Amazon Pay,Completed
+ORD0288,09-07-21,Headphones,Electronics,105,1,105,Sophia Collins,Miami,Gift Card,Cancelled
+ORD0289,26-04-24,Jeans,Clothing,46,4,184,Lucas Roberts,Phoenix,Credit Card,Completed
+ORD0290,05-12-18,Laptop,Electronics,1180,1,1180,Mia Stewart,Seattle,Debit Card,Pending
+ORD0291,17-10-19,T-Shirt,Clothing,24,2,48,James Sanchez,Dallas,Amazon Pay,Completed
+ORD0292,30-05-22,Blender,Home,76,1,76,Isabella Morris,Atlanta,Gift Card,Cancelled
+ORD0293,11-08-20,Smartphone,Electronics,590,3,1770,Jacob Rogers,Boston,Credit Card,Completed
+ORD0294,24-02-25,Necklace,Accessories,155,2,310,Olivia Reed,Chicago,Debit Card,Pending
+ORD0295,06-09-23,Sofa,Home,880,1,880,Noah Cook,Houston,Amazon Pay,Completed
+ORD0296,19-03-21,Smartwatch,Electronics,165,1,165,Emma Bailey,Los Angeles,Gift Card,Cancelled
+ORD0297,02-11-24,Headphones,Electronics,95,4,380,Ava Kelly,New York,Credit Card,Completed
+ORD0298,15-07-19,Jeans,Clothing,44,3,132,Mason Griffin,Miami,Debit Card,Pending
+ORD0299,28-01-22,Laptop,Electronics,1220,2,2440,Sophia Ortiz,Phoenix,Amazon Pay,Completed
+ORD0300,10-06-25,T-Shirt,Clothing,26,1,26,Lucas Simpson,Seattle,Gift Card,Cancelled
+ORD0301,23-04-20,Blender,Home,79,2,158,Isabella Gray,Dallas,Credit Card,Completed
+ORD0302,05-12-24,Smartphone,Electronics,610,1,610,Jacob Perry,Atlanta,Debit Card,Pending
+ORD0303,17-08-21,Necklace,Accessories,160,3,480,Olivia James,Chicago,Amazon Pay,Completed
+ORD0304,29-03-25,Sofa,Home,890,1,890,Noah Bennett,Houston,Gift Card,Cancelled
+ORD0305,11-10-22,Smartwatch,Electronics,185,2,370,Emma Foster,Los Angeles,Credit Card,Completed
+ORD0306,04-07-19,Headphones,Electronics,115,1,115,Ava Mitchell,New York,Debit Card,Pending
+ORD0307,26-01-23,Jeans,Clothing,47,4,188,Mason Perez,Miami,Amazon Pay,Completed
+ORD0308,18-06-20,Laptop,Electronics,1230,1,1230,Sophia Ward,Phoenix,Gift Card,Cancelled
+ORD0309,09-11-24,T-Shirt,Clothing,29,3,87,Lucas Torres,Seattle,Credit Card,Completed
+ORD0310,22-05-18,Blender,Home,81,1,81,Mia Howard,Dallas,Debit Card,Pending
+ORD0311,17-10-19,Smartphone,Electronics,595,2,1190,James Sanchez,Atlanta,Amazon Pay,Completed
+ORD0312,30-05-22,Necklace,Accessories,152,1,152,Isabella Morris,Boston,Gift Card,Cancelled
+ORD0313,11-08-20,Sofa,Home,895,1,895,Jacob Rogers,Chicago,Credit Card,Completed
+ORD0314,24-02-25,Smartwatch,Electronics,168,3,504,Olivia Reed,Denver,Debit Card,Pending
+ORD0315,06-09-23,Headphones,Electronics,118,1,118,Noah Cook,Houston,Amazon Pay,Completed
+ORD0316,19-03-21,Laptop,Electronics,1240,1,1240,Emma Bailey,Los Angeles,Gift Card,Cancelled
+ORD0317,02-11-24,Jeans,Clothing,45,2,90,Ava Kelly,New York,Credit Card,Completed
+ORD0318,15-07-19,T-Shirt,Clothing,23,4,92,Mason Griffin,Miami,Debit Card,Pending
+ORD0319,28-01-22,Blender,Home,77,1,77,Sophia Ortiz,Phoenix,Amazon Pay,Completed
+ORD0320,10-06-25,Smartphone,Electronics,650,1,650,Lucas Reed,Seattle,Gift Card,Cancelled
+ORD0321,13-12-20,Headphones,Electronics,122,2,244,Isabella Hughes,Dallas,Credit Card,Completed
+ORD0322,05-09-24,Laptop,Electronics,1250,1,1250,Jacob Bell,Atlanta,Debit Card,Pending
+ORD0323,22-03-21,Necklace,Accessories,158,1,158,Olivia Gonzalez,Chicago,Amazon Pay,Completed
+ORD0324,17-08-25,Sofa,Home,905,1,905,Noah Wood,Houston,Gift Card,Cancelled
+ORD0325,09-02-23,Smartwatch,Electronics,172,3,516,Emma Carter,Los Angeles,Credit Card,Completed
+ORD0326,30-07-19,T-Shirt,Clothing,25,5,125,Ava Nelson,New York,Debit Card,Pending
+ORD0327,14-04-22,Jeans,Clothing,48,1,48,Mason Patel,Miami,Amazon Pay,Completed
+ORD0328,26-11-18,Blender,Home,84,2,168,Sophia Kim,Phoenix,Gift Card,Cancelled
+ORD0329,08-06-24,Smartphone,Electronics,660,2,1320,Lucas Nguyen,Seattle,Credit Card,Completed
+ORD0330,21-01-20,Laptop,Electronics,1260,1,1260,Mia Patel,Dallas,Debit Card,Pending
+ORD0331,03-10-22,Headphones,Electronics,128,1,128,James Kim,Atlanta,Amazon Pay,Completed
+ORD0332,15-05-25,Necklace,Accessories,162,2,324,Isabella Chen,Boston,Gift Card,Cancelled
+ORD0333,29-12-21,Sofa,Home,915,1,915,Jacob Patel,Chicago,Credit Card,Completed
+ORD0334,11-03-23,Smartwatch,Electronics,178,4,712,Olivia Singh,Denver,Debit Card,Pending
+ORD0335,07-09-19,T-Shirt,Clothing,26,3,78,Noah Garcia,Houston,Amazon Pay,Completed
+ORD0336,20-02-24,Jeans,Clothing,49,2,98,Emma Wong,Los Angeles,Gift Card,Cancelled
+ORD0337,12-08-20,Blender,Home,86,1,86,Ava Ramirez,New York,Credit Card,Completed
+ORD0338,04-11-25,Laptop,Electronics,1270,1,1270,Mason Lopez,Miami,Debit Card,Pending
+ORD0339,28-06-22,Smartphone,Electronics,670,1,670,Sophia Martinez,Phoenix,Amazon Pay,Completed
+ORD0340,16-04-18,Headphones,Electronics,130,3,390,Lucas Hernandez,Seattle,Gift Card,Cancelled
+ORD0341,25-05-23,Sofa,Home,925,1,925,Isabella Patel,Dallas,Credit Card,Completed
+ORD0342,18-12-24,Smartwatch,Electronics,182,2,364,Jacob Singh,Atlanta,Debit Card,Pending
+ORD0343,09-07-20,Necklace,Accessories,168,1,168,Olivia Kim,Chicago,Amazon Pay,Completed
+ORD0344,02-10-25,Laptop,Electronics,1280,1,1280,Noah Chen,Houston,Gift Card,Cancelled
+ORD0345,14-03-21,T-Shirt,Clothing,27,4,108,Emma Nguyen,Los Angeles,Credit Card,Completed
+ORD0346,27-08-19,Jeans,Clothing,51,3,153,Ava Wong,New York,Debit Card,Pending
+ORD0347,11-02-22,Blender,Home,88,1,88,Mason Ramirez,Miami,Amazon Pay,Completed
+ORD0348,03-06-24,Smartphone,Electronics,680,2,1360,Sophia Garcia,Phoenix,Gift Card,Cancelled
+ORD0349,20-11-18,Headphones,Electronics,135,1,135,Lucas Lopez,Seattle,Credit Card,Completed
+ORD0350,08-04-25,Sofa,Home,935,1,935,Mia Singh,Dallas,Debit Card,Pending
+ORD0351,16-09-21,Necklace,Accessories,172,3,516,James Patel,Atlanta,Amazon Pay,Completed
+ORD0352,29-01-23,Smartwatch,Electronics,188,1,188,Isabella Kim,Boston,Gift Card,Cancelled
+ORD0353,12-05-20,Laptop,Electronics,1290,1,1290,Jacob Chen,Chicago,Credit Card,Completed
+ORD0354,05-08-24,T-Shirt,Clothing,28,2,56,Olivia Nguyen,Denver,Debit Card,Pending
+ORD0355,22-12-19,Jeans,Clothing,52,5,260,Noah Wong,Houston,Amazon Pay,Completed
+ORD0356,14-07-22,Blender,Home,90,2,180,Emma Ramirez,Los Angeles,Gift Card,Cancelled
+ORD0357,06-03-25,Smartphone,Electronics,690,1,690,Ava Martinez,New York,Credit Card,Completed
+ORD0358,19-10-20,Headphones,Electronics,140,4,560,Mason Hernandez,Miami,Debit Card,Pending
+ORD0359,01-06-21,Sofa,Home,945,1,945,Sophia Lopez,Phoenix,Amazon Pay,Completed
+ORD0360,24-02-24,Necklace,Accessories,178,1,178,Lucas Garcia,Seattle,Gift Card,Cancelled
+ORD0361,15-09-23,Laptop,Electronics,1300,1,1300,Isabella Wong,Dallas,Credit Card,Completed
+ORD0362,28-04-25,Smartwatch,Electronics,192,2,384,Jacob Ramirez,Atlanta,Debit Card,Pending
+ORD0363,10-01-21,T-Shirt,Clothing,29,3,87,Olivia Patel,Chicago,Amazon Pay,Completed
+ORD0364,03-07-24,Jeans,Clothing,53,1,53,Noah Singh,Houston,Gift Card,Cancelled
+ORD0365,21-11-19,Blender,Home,92,4,368,Emma Kim,Los Angeles,Credit Card,Completed
+ORD0366,07-03-20,Smartphone,Electronics,700,1,700,Ava Chen,New York,Debit Card,Pending
+ORD0367,19-08-22,Headphones,Electronics,145,2,290,Mason Nguyen,Miami,Amazon Pay,Completed
+ORD0368,12-05-25,Sofa,Home,955,1,955,Sophia Wong,Phoenix,Gift Card,Cancelled
+ORD0369,04-12-21,Necklace,Accessories,182,1,182,Lucas Patel,Seattle,Credit Card,Completed
+ORD0370,26-06-18,Laptop,Electronics,1310,1,1310,Mia Ramirez,Dallas,Debit Card,Pending
+ORD0371,09-02-24,Smartwatch,Electronics,198,3,594,James Singh,Atlanta,Amazon Pay,Completed
+ORD0372,17-10-20,T-Shirt,Clothing,30,2,60,Isabella Kim,Boston,Gift Card,Cancelled
+ORD0373,30-04-23,Jeans,Clothing,54,5,270,Jacob Chen,Chicago,Credit Card,Completed
+ORD0374,14-09-19,Blender,Home,94,1,94,Olivia Nguyen,Denver,Debit Card,Pending
+ORD0375,06-01-25,Smartphone,Electronics,710,2,1420,Noah Wong,Houston,Amazon Pay,Completed
+ORD0376,22-07-21,Headphones,Electronics,150,1,150,Emma Ramirez,Los Angeles,Gift Card,Cancelled
+ORD0377,05-03-24,Sofa,Home,965,2,1930,Ava Martinez,New York,Credit Card,Completed
+ORD0378,18-11-18,Necklace,Accessories,188,4,752,Mason Hernandez,Miami,Debit Card,Pending
+ORD0379,29-08-22,Laptop,Electronics,1320,1,1320,Sophia Lopez,Phoenix,Amazon Pay,Completed
+ORD0380,11-05-20,Smartwatch,Electronics,205,1,205,Lucas Garcia,Seattle,Gift Card,Cancelled
+ORD0381,03-12-25,T-Shirt,Clothing,31,3,93,Isabella Patel,Dallas,Credit Card,Completed
+ORD0382,16-06-19,Jeans,Clothing,55,2,110,Jacob Singh,Atlanta,Debit Card,Pending
+ORD0383,28-02-24,Blender,Home,96,1,96,Olivia Kim,Chicago,Amazon Pay,Completed
+ORD0384,09-10-21,Smartphone,Electronics,720,1,720,Noah Chen,Houston,Gift Card,Cancelled
+ORD0385,21-04-23,Headphones,Electronics,155,3,465,Emma Nguyen,Los Angeles,Credit Card,Completed
+ORD0386,14-01-20,Sofa,Home,975,1,975,Ava Wong,New York,Debit Card,Pending
+ORD0387,07-09-25,Necklace,Accessories,192,2,384,Mason Ramirez,Miami,Amazon Pay,Completed
+ORD0388,30-07-18,Laptop,Electronics,1330,1,1330,Sophia Garcia,Phoenix,Gift Card,Cancelled
+ORD0389,22-03-22,Smartwatch,Electronics,210,4,840,Lucas Lopez,Seattle,Credit Card,Completed
+ORD0390,05-11-24,T-Shirt,Clothing,32,1,32,Mia Singh,Dallas,Debit Card,Pending
+ORD0391,18-08-19,Jeans,Clothing,56,2,112,James Patel,Atlanta,Amazon Pay,Completed
+ORD0392,10-05-21,Blender,Home,98,3,294,Isabella Chen,Boston,Gift Card,Cancelled
+ORD0393,26-12-23,Smartphone,Electronics,730,1,730,Jacob Wong,Chicago,Credit Card,Completed
+ORD0394,02-06-20,Headphones,Electronics,160,2,320,Olivia Ramirez,Denver,Debit Card,Pending
+ORD0395,15-02-25,Sofa,Home,985,1,985,Noah Martinez,Houston,Amazon Pay,Completed
+ORD0396,08-10-22,Necklace,Accessories,198,1,198,Emma Hernandez,Los Angeles,Gift Card,Cancelled
+ORD0397,29-04-24,Laptop,Electronics,1340,2,2680,Ava Lopez,New York,Credit Card,Completed
+ORD0398,12-07-19,Smartwatch,Electronics,215,1,215,Mason Garcia,Miami,Debit Card,Pending
+ORD0399,04-01-21,T-Shirt,Clothing,33,4,132,Sophia Patel,Phoenix,Amazon Pay,Completed
+ORD0400,27-09-25,Jeans,Clothing,57,1,57,Lucas Singh,Seattle,Gift Card,Cancelled
+ORD0401,19-03-20,Blender,Home,100,2,200,Isabella Kim,Dallas,Credit Card,Completed
+ORD0402,11-12-23,Smartphone,Electronics,740,3,2220,Jacob Chen,Atlanta,Debit Card,Pending
+ORD0403,23-05-18,Necklace,Accessories,202,1,202,Olivia Nguyen,Chicago,Amazon Pay,Completed
+ORD0404,06-08-24,Sofa,Home,995,1,995,Noah Wong,Houston,Gift Card,Cancelled
+ORD0405,30-11-21,Headphones,Electronics,165,2,330,Emma Ramirez,Los Angeles,Credit Card,Completed
+ORD0406,14-02-19,Laptop,Electronics,1350,1,1350,Ava Martinez,New York,Debit Card,Pending
+ORD0407,07-06-25,Smartwatch,Electronics,220,1,220,Mason Hernandez,Miami,Amazon Pay,Completed
+ORD0408,20-10-20,T-Shirt,Clothing,34,5,170,Sophia Lopez,Phoenix,Gift Card,Cancelled
+ORD0409,03-04-22,Jeans,Clothing,58,3,174,Lucas Garcia,Seattle,Credit Card,Completed
+ORD0410,16-07-24,Blender,Home,102,1,102,Mia Singh,Dallas,Debit Card,Pending
+ORD0411,25-09-23,Laptop,Electronics,1360,1,1360,Isabella Garcia,Dallas,Credit Card,Completed
+ORD0412,08-05-20,Smartwatch,Electronics,225,2,450,Jacob Kim,Atlanta,Debit Card,Pending
+ORD0413,19-12-24,T-Shirt,Clothing,35,1,35,Olivia Patel,Chicago,Amazon Pay,Completed
+ORD0414,02-03-21,Jeans,Clothing,59,4,236,Noah Singh,Houston,Gift Card,Cancelled
+ORD0415,14-08-19,Blender,Home,104,3,312,Emma Chen,Los Angeles,Credit Card,Completed
+ORD0416,27-01-25,Smartphone,Electronics,750,1,750,Ava Wong,New York,Debit Card,Pending
+ORD0417,10-06-22,Headphones,Electronics,170,2,340,Mason Ramirez,Miami,Amazon Pay,Completed
+ORD0418,03-11-18,Sofa,Home,1005,1,1005,Sophia Nguyen,Phoenix,Gift Card,Cancelled
+ORD0419,22-04-24,Necklace,Accessories,205,1,205,Lucas Lopez,Seattle,Credit Card,Completed
+ORD0420,15-07-20,Laptop,Electronics,1370,1,1370,Mia Hernandez,Dallas,Debit Card,Pending
+ORD0421,09-02-23,Smartwatch,Electronics,230,3,690,James Martinez,Atlanta,Amazon Pay,Completed
+ORD0422,30-10-19,T-Shirt,Clothing,36,2,72,Isabella Garcia,Boston,Gift Card,Cancelled
+ORD0423,12-05-25,Jeans,Clothing,60,1,60,Jacob Wong,Chicago,Credit Card,Completed
+ORD0424,05-09-21,Blender,Home,106,5,530,Olivia Kim,Denver,Debit Card,Pending
+ORD0425,18-12-24,Smartphone,Electronics,760,2,1520,Noah Patel,Houston,Amazon Pay,Completed
+ORD0426,01-08-20,Headphones,Electronics,175,1,175,Emma Singh,Los Angeles,Gift Card,Cancelled
+ORD0427,24-03-22,Sofa,Home,1015,2,2030,Ava Chen,New York,Credit Card,Completed
+ORD0428,07-06-25,Necklace,Accessories,210,4,840,Mason Ramirez,Miami,Debit Card,Pending
+ORD0429,29-11-18,Laptop,Electronics,1380,1,1380,Sophia Wong,Phoenix,Amazon Pay,Completed
+ORD0430,16-04-21,Smartwatch,Electronics,235,1,235,Lucas Nguyen,Seattle,Gift Card,Cancelled
+ORD0431,11-09-23,T-Shirt,Clothing,37,3,111,Isabella Patel,Dallas,Credit Card,Completed
+ORD0432,04-02-19,Jeans,Clothing,61,2,122,Jacob Kim,Atlanta,Debit Card,Pending
+ORD0433,27-07-24,Blender,Home,108,1,108,Olivia Garcia,Chicago,Amazon Pay,Completed
+ORD0434,20-01-20,Smartphone,Electronics,770,3,2310,Noah Lopez,Houston,Gift Card,Cancelled
+ORD0435,13-05-22,Headphones,Electronics,180,2,360,Emma Hernandez,Los Angeles,Credit Card,Completed
+ORD0436,06-10-25,Sofa,Home,1025,1,1025,Ava Martinez,New York,Debit Card,Pending
+ORD0437,29-03-21,Necklace,Accessories,215,1,215,Mason Garcia,Miami,Amazon Pay,Completed
+ORD0438,22-08-18,Laptop,Electronics,1390,1,1390,Sophia Patel,Phoenix,Gift Card,Cancelled
+ORD0439,15-12-23,Smartwatch,Electronics,240,4,960,Lucas Singh,Seattle,Credit Card,Completed
+ORD0440,08-06-20,T-Shirt,Clothing,38,1,38,Mia Wong,Dallas,Debit Card,Pending
+ORD0441,01-11-24,Jeans,Clothing,62,5,310,James Chen,Atlanta,Amazon Pay,Completed
+ORD0442,24-04-19,Blender,Home,110,2,220,Isabella Nguyen,Boston,Gift Card,Cancelled
+ORD0443,17-09-22,Smartphone,Electronics,780,1,780,Jacob Ramirez,Chicago,Credit Card,Completed
+ORD0444,10-02-25,Headphones,Electronics,185,3,555,Olivia Lopez,Denver,Debit Card,Pending
+ORD0445,03-07-21,Sofa,Home,1035,1,1035,Noah Martinez,Houston,Amazon Pay,Completed
+ORD0446,26-12-18,Necklace,Accessories,220,2,440,Emma Garcia,Los Angeles,Gift Card,Cancelled
+ORD0447,19-05-24,Laptop,Electronics,1400,2,2800,Ava Wong,New York,Credit Card,Completed
+ORD0448,12-10-20,Smartwatch,Electronics,245,1,245,Mason Hernandez,Miami,Debit Card,Pending
+ORD0449,05-03-23,T-Shirt,Clothing,39,4,156,Sophia Kim,Phoenix,Amazon Pay,Completed
+ORD0450,28-08-25,Jeans,Clothing,63,1,63,Lucas Patel,Seattle,Gift Card,Cancelled
+ORD0451,21-01-19,Blender,Home,112,3,336,Isabella Singh,Dallas,Credit Card,Completed
+ORD0452,14-06-22,Smartphone,Electronics,790,2,1580,Jacob Garcia,Atlanta,Debit Card,Pending
+ORD0453,07-11-24,Necklace,Accessories,225,1,225,Olivia Nguyen,Chicago,Amazon Pay,Completed
+ORD0454,30-04-20,Headphones,Electronics,190,1,190,Noah Chen,Houston,Gift Card,Cancelled
+ORD0455,23-09-21,Sofa,Home,1045,1,1045,Emma Ramirez,Los Angeles,Credit Card,Completed
+ORD0456,16-02-25,Laptop,Electronics,1410,1,1410,Ava Lopez,New York,Debit Card,Pending
+ORD0457,09-07-18,Smartwatch,Electronics,250,2,500,Mason Wong,Miami,Amazon Pay,Completed
+ORD0458,02-12-23,T-Shirt,Clothing,40,2,80,Sophia Martinez,Phoenix,Gift Card,Cancelled
+ORD0459,25-05-20,Jeans,Clothing,64,3,192,Lucas Hernandez,Seattle,Credit Card,Completed
+ORD0460,18-10-24,Blender,Home,114,1,114,Mia Garcia,Dallas,Debit Card,Pending
+ORD0461,11-03-19,Smartphone,Electronics,800,1,800,James Patel,Atlanta,Amazon Pay,Completed
+ORD0462,04-08-22,Necklace,Accessories,230,5,1150,Isabella Kim,Boston,Gift Card,Cancelled
+ORD0463,27-01-25,Headphones,Electronics,195,2,390,Jacob Singh,Chicago,Credit Card,Completed
+ORD0464,20-06-21,Sofa,Home,1055,1,1055,Olivia Wong,Denver,Debit Card,Pending
+ORD0465,13-11-18,Laptop,Electronics,1420,1,1420,Noah Ramirez,Houston,Amazon Pay,Completed
+ORD0466,06-04-24,Smartwatch,Electronics,255,3,765,Emma Nguyen,Los Angeles,Gift Card,Cancelled
+ORD0467,29-09-20,T-Shirt,Clothing,41,1,41,Ava Chen,New York,Credit Card,Completed
+ORD0468,22-02-23,Jeans,Clothing,65,4,260,Mason Patel,Miami,Debit Card,Pending
+ORD0469,15-07-19,Blender,Home,116,2,232,Sophia Garcia,Phoenix,Amazon Pay,Completed
+ORD0470,08-12-25,Smartphone,Electronics,810,1,810,Lucas Lopez,Seattle,Gift Card,Cancelled
+ORD0471,25-09-2018,Laptop,Electronics,1360,1,1360,Isabella Garcia,Dallas,Credit Card,Completed
+ORD0472,08-05-2015,Smartwatch,Electronics,225,2,450,Jacob Kim,Atlanta,Debit Card,Pending
+ORD0473,19-12-2012,T-Shirt,Clothing,35,1,35,Olivia Patel,Chicago,Amazon Pay,Completed
+ORD0474,02-03-2010,Jeans,Clothing,59,4,236,Noah Singh,Houston,Gift Card,Cancelled
+ORD0475,14-08-2013,Blender,Home,104,3,312,Emma Chen,Los Angeles,Credit Card,Completed
+ORD0476,27-01-2016,Smartphone,Electronics,750,1,750,Ava Wong,New York,Debit Card,Pending
+ORD0477,10-06-2014,Headphones,Electronics,170,2,340,Mason Ramirez,Miami,Amazon Pay,Completed
+ORD0478,03-11-2011,Sofa,Home,1005,1,1005,Sophia Nguyen,Phoenix,Gift Card,Cancelled
+ORD0479,22-04-2017,Necklace,Accessories,205,1,205,Lucas Lopez,Seattle,Credit Card,Completed
+ORD0480,15-07-2019,Laptop,Electronics,1370,1,1370,Mia Hernandez,Dallas,Debit Card,Pending
+ORD0481,09-02-2020,Smartwatch,Electronics,230,3,690,James Martinez,Atlanta,Amazon Pay,Completed
+ORD0482,30-10-2014,T-Shirt,Clothing,36,2,72,Isabella Garcia,Boston,Gift Card,Cancelled
+ORD0483,12-05-2012,Jeans,Clothing,60,1,60,Jacob Wong,Chicago,Credit Card,Completed
+ORD0484,05-09-2016,Blender,Home,106,5,530,Olivia Kim,Denver,Debit Card,Pending
+ORD0485,18-12-2013,Smartphone,Electronics,760,2,1520,Noah Patel,Houston,Amazon Pay,Completed
+ORD0486,01-08-2015,Headphones,Electronics,175,1,175,Emma Singh,Los Angeles,Gift Card,Cancelled
+ORD0487,24-03-2017,Sofa,Home,1015,2,2030,Ava Chen,New York,Credit Card,Completed
+ORD0488,07-06-2011,Necklace,Accessories,210,4,840,Mason Ramirez,Miami,Debit Card,Pending
+ORD0489,29-11-2018,Laptop,Electronics,1380,1,1380,Sophia Wong,Phoenix,Amazon Pay,Completed
+ORD0490,16-04-2014,Smartwatch,Electronics,235,1,235,Lucas Nguyen,Seattle,Gift Card,Cancelled
+ORD0491,11-09-2012,T-Shirt,Clothing,37,3,111,Isabella Patel,Dallas,Credit Card,Completed
+ORD0492,04-02-2019,Jeans,Clothing,61,2,122,Jacob Kim,Atlanta,Debit Card,Pending
+ORD0493,27-07-2016,Blender,Home,108,1,108,Olivia Garcia,Chicago,Amazon Pay,Completed
+ORD0494,20-01-2010,Smartphone,Electronics,770,3,2310,Noah Lopez,Houston,Gift Card,Cancelled
+ORD0495,13-05-2013,Headphones,Electronics,180,2,360,Emma Hernandez,Los Angeles,Credit Card,Completed
+ORD0496,06-10-2017,Sofa,Home,1025,1,1025,Ava Martinez,New York,Debit Card,Pending
+ORD0497,29-03-2020,Necklace,Accessories,215,1,215,Mason Garcia,Miami,Amazon Pay,Completed
+ORD0498,22-08-2015,Laptop,Electronics,1390,1,1390,Sophia Patel,Phoenix,Gift Card,Cancelled
+ORD0499,15-12-2011,Smartwatch,Electronics,240,4,960,Lucas Singh,Seattle,Credit Card,Completed
+ORD0500,08-06-2014,T-Shirt,Clothing,38,1,38,Mia Wong,Dallas,Debit Card,Pending
+ORD0501,25-09-2018,Laptop,Electronics,1360,1,1360,Isabella Garcia,Dallas,Credit Card,Completed
+ORD0502,08-05-2015,Smartwatch,Electronics,225,2,450,Jacob Kim,Atlanta,Debit Card,Pending
+ORD0503,19-12-2012,T-Shirt,Clothing,35,1,35,Olivia Patel,Chicago,Amazon Pay,Completed
+ORD0504,02-03-2010,Jeans,Clothing,59,4,236,Noah Singh,Houston,Gift Card,Cancelled
+ORD0505,14-08-2013,Blender,Home,104,3,312,Emma Chen,Los Angeles,Credit Card,Completed
+ORD0506,27-01-2016,Smartphone,Electronics,750,1,750,Ava Wong,New York,Debit Card,Pending
+ORD0507,10-06-2014,Headphones,Electronics,170,2,340,Mason Ramirez,Miami,Amazon Pay,Completed
+ORD0508,03-11-2011,Sofa,Home,1005,1,1005,Sophia Nguyen,Phoenix,Gift Card,Cancelled
+ORD0509,22-04-2017,Necklace,Accessories,205,1,205,Lucas Lopez,Seattle,Credit Card,Completed
+ORD0510,15-07-2019,Laptop,Electronics,1370,1,1370,Mia Hernandez,Dallas,Debit Card,Pending
+ORD0511,09-02-2020,Smartwatch,Electronics,230,3,690,James Martinez,Atlanta,Amazon Pay,Completed
+ORD0512,30-10-2014,T-Shirt,Clothing,36,2,72,Isabella Garcia,Boston,Gift Card,Cancelled
+ORD0513,12-05-2012,Jeans,Clothing,60,1,60,Jacob Wong,Chicago,Credit Card,Completed
+ORD0514,05-09-2016,Blender,Home,106,5,530,Olivia Kim,Denver,Debit Card,Pending
+ORD0515,18-12-2013,Smartphone,Electronics,760,2,1520,Noah Patel,Houston,Amazon Pay,Completed
+ORD0516,01-08-2015,Headphones,Electronics,175,1,175,Emma Singh,Los Angeles,Gift Card,Cancelled
+ORD0517,24-03-2017,Sofa,Home,1015,2,2030,Ava Chen,New York,Credit Card,Completed
+ORD0518,07-06-2011,Necklace,Accessories,210,4,840,Mason Ramirez,Miami,Debit Card,Pending
+ORD0519,29-11-2018,Laptop,Electronics,1380,1,1380,Sophia Wong,Phoenix,Amazon Pay,Completed
+ORD0520,16-04-2014,Smartwatch,Electronics,235,1,235,Lucas Nguyen,Seattle,Gift Card,Cancelled
+ORD0521,11-09-2012,T-Shirt,Clothing,37,3,111,Isabella Patel,Dallas,Credit Card,Completed
+ORD0522,04-02-2019,Jeans,Clothing,61,2,122,Jacob Kim,Atlanta,Debit Card,Pending
+ORD0523,27-07-2016,Blender,Home,108,1,108,Olivia Garcia,Chicago,Amazon Pay,Completed
+ORD0524,20-01-2010,Smartphone,Electronics,770,3,2310,Noah Lopez,Houston,Gift Card,Cancelled
+ORD0525,13-05-2013,Headphones,Electronics,180,2,360,Emma Hernandez,Los Angeles,Credit Card,Completed
+ORD0526,06-10-2017,Sofa,Home,1025,1,1025,Ava Martinez,New York,Debit Card,Pending
+ORD0527,29-03-2020,Necklace,Accessories,215,1,215,Mason Garcia,Miami,Amazon Pay,Completed
+ORD0528,22-08-2015,Laptop,Electronics,1390,1,1390,Sophia Patel,Phoenix,Gift Card,Cancelled
+ORD0529,15-12-2011,Smartwatch,Electronics,240,4,960,Lucas Singh,Seattle,Credit Card,Completed
+ORD0530,08-06-2014,T-Shirt,Clothing,38,1,38,Mia Wong,Dallas,Debit Card,Pending
+ORD0531,01-11-2016,Jeans,Clothing,62,5,310,James Chen,Atlanta,Amazon Pay,Completed
+ORD0532,24-04-2019,Blender,Home,110,2,220,Isabella Nguyen,Boston,Gift Card,Cancelled
+ORD0533,17-09-2012,Smartphone,Electronics,780,1,780,Jacob Ramirez,Chicago,Credit Card,Completed
+ORD0534,10-02-2018,Headphones,Electronics,185,3,555,Olivia Lopez,Denver,Debit Card,Pending
+ORD0535,03-07-2013,Sofa,Home,1035,1,1035,Noah Martinez,Houston,Amazon Pay,Completed
+ORD0536,26-12-2015,Necklace,Accessories,220,2,440,Emma Garcia,Los Angeles,Gift Card,Cancelled
+ORD0537,19-05-2017,Laptop,Electronics,1400,2,2800,Ava Wong,New York,Credit Card,Completed
+ORD0538,12-10-2020,Smartwatch,Electronics,245,1,245,Mason Hernandez,Miami,Debit Card,Pending
+ORD0539,05-03-2011,T-Shirt,Clothing,39,4,156,Sophia Kim,Phoenix,Amazon Pay,Completed
+ORD0540,28-08-2014,Jeans,Clothing,63,1,63,Lucas Patel,Seattle,Gift Card,Cancelled
+ORD0541,21-01-2019,Blender,Home,112,3,336,Isabella Singh,Dallas,Credit Card,Completed
+ORD0542,14-06-2016,Smartphone,Electronics,790,2,1580,Jacob Garcia,Atlanta,Debit Card,Pending
+ORD0543,07-11-2012,Necklace,Accessories,225,1,225,Olivia Nguyen,Chicago,Amazon Pay,Completed
+ORD0544,30-04-2018,Headphones,Electronics,190,1,190,Noah Chen,Houston,Gift Card,Cancelled
+ORD0545,23-09-2020,Sofa,Home,1045,1,1045,Emma Ramirez,Los Angeles,Credit Card,Completed
+ORD0546,16-02-2013,Smartwatch,Electronics,250,2,500,Ava Lopez,New York,Debit Card,Pending
+ORD0547,09-07-2015,Laptop,Electronics,1410,1,1410,Mason Wong,Miami,Amazon Pay,Completed
+ORD0548,02-12-2011,T-Shirt,Clothing,40,2,80,Sophia Martinez,Phoenix,Gift Card,Cancelled
+ORD0549,25-05-2017,Jeans,Clothing,64,3,192,Lucas Hernandez,Seattle,Credit Card,Completed
+ORD0550,18-10-2014,Blender,Home,114,1,114,Mia Garcia,Dallas,Debit Card,Pending
+ORD0551,11-03-2019,Smartphone,Electronics,800,1,800,James Patel,Atlanta,Amazon Pay,Completed
+ORD0552,04-08-2016,Necklace,Accessories,230,5,1150,Isabella Kim,Boston,Gift Card,Cancelled
+ORD0553,27-01-2012,Headphones,Electronics,195,2,390,Jacob Singh,Chicago,Credit Card,Completed
+ORD0554,20-06-2018,Sofa,Home,1055,1,1055,Olivia Wong,Denver,Debit Card,Pending
+ORD0555,13-11-2020,Laptop,Electronics,1420,1,1420,Noah Ramirez,Houston,Amazon Pay,Completed
+ORD0556,06-04-2013,Smartwatch,Electronics,255,3,765,Emma Nguyen,Los Angeles,Gift Card,Cancelled
+ORD0557,29-09-2015,T-Shirt,Clothing,41,1,41,Ava Chen,New York,Credit Card,Completed
+ORD0558,22-02-2017,Jeans,Clothing,65,4,260,Mason Patel,Miami,Debit Card,Pending
+ORD0559,15-07-2019,Blender,Home,116,2,232,Sophia Garcia,Phoenix,Amazon Pay,Completed
+ORD0560,08-12-2011,Smartphone,Electronics,810,1,810,Lucas Lopez,Seattle,Gift Card,Cancelled
+ORD0561,01-05-2014,Laptop,Electronics,1430,2,2860,Isabella Patel,Dallas,Credit Card,Completed
+ORD0562,14-08-2016,Smartwatch,Electronics,260,1,260,Jacob Kim,Atlanta,Debit Card,Pending
+ORD0563,27-03-2012,T-Shirt,Clothing,42,3,126,Olivia Singh,Chicago,Amazon Pay,Completed
+ORD0564,10-10-2018,Jeans,Clothing,66,2,132,Noah Wong,Houston,Gift Card,Cancelled
+ORD0565,03-02-2020,Blender,Home,118,4,472,Emma Chen,Los Angeles,Credit Card,Completed
+ORD0566,19-07-2013,Smartphone,Electronics,820,1,820,Ava Ramirez,New York,Debit Card,Pending
+ORD0567,12-01-2015,Headphones,Electronics,200,2,400,Mason Garcia,Miami,Amazon Pay,Completed
+ORD0568,05-09-2017,Sofa,Home,1065,1,1065,Sophia Lopez,Phoenix,Gift Card,Cancelled
+ORD0569,28-04-2019,Necklace,Accessories,235,1,235,Lucas Martinez,Seattle,Credit Card,Completed
+ORD0570,21-11-2011,Laptop,Electronics,1440,1,1440,Mia Singh,Dallas,Debit Card,Pending
+ORD0571,15-06-2014,Laptop,Electronics,1450,1,1450,Isabella Wong,Dallas,Credit Card,Completed
+ORD0572,28-09-2016,Smartwatch,Electronics,265,2,530,Jacob Patel,Atlanta,Debit Card,Pending
+ORD0573,11-02-2012,T-Shirt,Clothing,43,1,43,Olivia Garcia,Chicago,Amazon Pay,Completed
+ORD0574,04-07-2018,Jeans,Clothing,67,3,201,Noah Kim,Houston,Gift Card,Cancelled
+ORD0575,22-12-2013,Blender,Home,120,2,240,Emma Singh,Los Angeles,Credit Card,Completed
+ORD0576,09-05-2015,Smartphone,Electronics,830,1,830,Ava Nguyen,New York,Debit Card,Pending
+ORD0577,03-10-2017,Headphones,Electronics,205,4,820,Mason Lopez,Miami,Amazon Pay,Completed
+ORD0578,16-01-2011,Sofa,Home,1075,1,1075,Sophia Chen,Phoenix,Gift Card,Cancelled
+ORD0579,29-08-2019,Necklace,Accessories,240,1,240,Lucas Ramirez,Seattle,Credit Card,Completed
+ORD0580,12-03-2020,Laptop,Electronics,1460,1,1460,Mia Garcia,Dallas,Debit Card,Pending
+ORD0581,25-11-2014,Smartwatch,Electronics,270,3,810,James Wong,Atlanta,Amazon Pay,Completed
+ORD0582,07-04-2016,T-Shirt,Clothing,44,5,220,Isabella Kim,Boston,Gift Card,Cancelled
+ORD0583,20-09-2012,Jeans,Clothing,68,1,68,Jacob Singh,Chicago,Credit Card,Completed
+ORD0584,02-06-2018,Blender,Home,122,1,122,Olivia Patel,Denver,Debit Card,Pending
+ORD0585,14-01-2013,Smartphone,Electronics,840,2,1680,Noah Hernandez,Houston,Amazon Pay,Completed
+ORD0586,27-08-2015,Headphones,Electronics,210,1,210,Emma Martinez,Los Angeles,Gift Card,Cancelled
+ORD0587,10-12-2017,Sofa,Home,1085,2,2170,Ava Lopez,New York,Credit Card,Completed
+ORD0588,03-07-2011,Necklace,Accessories,245,2,490,Mason Wong,Miami,Debit Card,Pending
+ORD0589,16-02-2019,Laptop,Electronics,1470,1,1470,Sophia Ramirez,Phoenix,Amazon Pay,Completed
+ORD0590,29-05-2014,Smartwatch,Electronics,275,1,275,Lucas Chen,Seattle,Gift Card,Cancelled
+ORD0591,12-10-2016,T-Shirt,Clothing,45,2,90,Isabella Nguyen,Dallas,Credit Card,Completed
+ORD0592,05-03-2012,Jeans,Clothing,69,4,276,Jacob Garcia,Atlanta,Debit Card,Pending
+ORD0593,18-08-2020,Blender,Home,124,3,372,Olivia Singh,Chicago,Amazon Pay,Completed
+ORD0594,01-11-2015,Smartphone,Electronics,850,1,850,Noah Patel,Houston,Gift Card,Cancelled
+ORD0595,24-04-2013,Headphones,Electronics,215,3,645,Emma Kim,Los Angeles,Credit Card,Completed
+ORD0596,07-09-2017,Sofa,Home,1095,1,1095,Ava Garcia,New York,Debit Card,Pending
+ORD0597,30-06-2011,Necklace,Accessories,250,1,250,Mason Nguyen,Miami,Amazon Pay,Completed
+ORD0598,13-01-2018,Laptop,Electronics,1480,2,2960,Sophia Lopez,Phoenix,Gift Card,Cancelled
+ORD0599,26-07-2014,Smartwatch,Electronics,280,4,1120,Lucas Martinez,Seattle,Credit Card,Completed
+ORD0600,09-12-2016,T-Shirt,Clothing,46,1,46,Mia Wong,Dallas,Debit Card,Pending
+ORD0601,22-05-2012,Jeans,Clothing,70,2,140,James Chen,Atlanta,Amazon Pay,Completed
+ORD0602,04-10-2019,Blender,Home,126,5,630,Isabella Patel,Boston,Gift Card,Cancelled
+ORD0603,17-03-2015,Smartphone,Electronics,860,1,860,Jacob Ramirez,Chicago,Credit Card,Completed
+ORD0604,30-08-2013,Headphones,Electronics,220,2,440,Olivia Hernandez,Denver,Debit Card,Pending
+ORD0605,12-11-2017,Sofa,Home,1105,1,1105,Noah Singh,Houston,Amazon Pay,Completed
+ORD0606,25-02-2020,Necklace,Accessories,255,3,765,Emma Lopez,Los Angeles,Gift Card,Cancelled
+ORD0607,08-07-2011,Laptop,Electronics,1490,1,1490,Ava Kim,New York,Credit Card,Completed
+ORD0608,21-12-2014,Smartwatch,Electronics,285,1,285,Mason Garcia,Miami,Debit Card,Pending
+ORD0609,04-06-2016,T-Shirt,Clothing,47,3,141,Sophia Nguyen,Phoenix,Amazon Pay,Completed
+ORD0610,27-01-2018,Jeans,Clothing,71,1,71,Lucas Patel,Seattle,Gift Card,Cancelled
+ORD0611,10-04-2012,Blender,Home,128,2,256,Isabella Singh,Dallas,Credit Card,Completed
+ORD0612,23-09-2015,Smartphone,Electronics,870,3,2610,Jacob Wong,Atlanta,Debit Card,Pending
+ORD0613,06-02-2017,Necklace,Accessories,260,1,260,Olivia Chen,Chicago,Amazon Pay,Completed
+ORD0614,19-07-2019,Headphones,Electronics,225,1,225,Noah Ramirez,Houston,Gift Card,Cancelled
+ORD0615,02-12-2013,Sofa,Home,1115,1,1115,Emma Martinez,Los Angeles,Credit Card,Completed
+ORD0616,15-05-2011,Laptop,Electronics,1500,1,1500,Ava Hernandez,New York,Debit Card,Pending
+ORD0617,28-10-2016,Smartwatch,Electronics,290,2,580,Mason Lopez,Miami,Amazon Pay,Completed
+ORD0618,11-03-2014,T-Shirt,Clothing,48,4,192,Sophia Garcia,Phoenix,Gift Card,Cancelled
+ORD0619,24-08-2020,Jeans,Clothing,72,1,72,Lucas Kim,Seattle,Credit Card,Completed
+ORD0620,07-01-2012,Blender,Home,130,1,130,Mia Singh,Dallas,Debit Card,Pending
+ORD0621,20-06-2018,Smartphone,Electronics,880,2,1760,James Patel,Atlanta,Amazon Pay,Completed
+ORD0622,03-11-2015,Necklace,Accessories,265,5,1325,Isabella Nguyen,Boston,Gift Card,Cancelled
+ORD0623,16-04-2017,Headphones,Electronics,230,2,460,Jacob Chen,Chicago,Credit Card,Completed
+ORD0624,29-09-2011,Sofa,Home,1125,2,2250,Olivia Wong,Denver,Debit Card,Pending
+ORD0625,12-02-2019,Laptop,Electronics,1510,1,1510,Noah Garcia,Houston,Amazon Pay,Completed
+ORD0626,25-07-2013,Smartwatch,Electronics,295,3,885,Emma Patel,Los Angeles,Gift Card,Cancelled
+ORD0627,08-12-2016,T-Shirt,Clothing,49,1,49,Ava Singh,New York,Credit Card,Completed
+ORD0628,21-05-2014,Jeans,Clothing,73,3,219,Mason Kim,Miami,Debit Card,Pending
+ORD0629,04-10-2020,Blender,Home,132,2,264,Sophia Lopez,Phoenix,Amazon Pay,Completed
+ORD0630,17-03-2012,Smartphone,Electronics,890,1,890,Lucas Nguyen,Seattle,Gift Card,Cancelled
+ORD0631,30-08-2018,Laptop,Electronics,1520,1,1520,Isabella Ramirez,Dallas,Credit Card,Completed
+ORD0632,13-01-2015,Smartwatch,Electronics,300,1,300,Jacob Martinez,Atlanta,Debit Card,Pending
+ORD0633,26-06-2017,T-Shirt,Clothing,50,5,250,Olivia Hernandez,Chicago,Amazon Pay,Completed
+ORD0634,09-11-2011,Jeans,Clothing,74,2,148,Noah Chen,Houston,Gift Card,Cancelled
+ORD0635,22-04-2019,Blender,Home,134,4,536,Emma Garcia,Los Angeles,Credit Card,Completed
+ORD0636,05-09-2013,Smartphone,Electronics,900,1,900,Ava Wong,New York,Debit Card,Pending
+ORD0637,18-02-2016,Headphones,Electronics,235,3,705,Mason Patel,Miami,Amazon Pay,Completed
+ORD0638,01-07-2020,Sofa,Home,1135,1,1135,Sophia Singh,Phoenix,Gift Card,Cancelled
+ORD0639,14-12-2014,Necklace,Accessories,270,1,270,Lucas Kim,Seattle,Credit Card,Completed
+ORD0640,27-05-2012,Laptop,Electronics,1530,2,3060,Mia Chen,Dallas,Debit Card,Pending
+ORD0641,10-08-2018,Smartwatch,Electronics,305,1,305,James Garcia,Atlanta,Amazon Pay,Completed
+ORD0642,23-01-2015,T-Shirt,Clothing,51,2,102,Isabella Lopez,Boston,Gift Card,Cancelled
+ORD0643,06-06-2017,Jeans,Clothing,75,1,75,Jacob Nguyen,Chicago,Credit Card,Completed
+ORD0644,19-11-2013,Blender,Home,136,3,408,Olivia Patel,Denver,Debit Card,Pending
+ORD0645,02-04-2019,Smartphone,Electronics,910,2,1820,Noah Ramirez,Houston,Amazon Pay,Completed
+ORD0646,15-09-2011,Headphones,Electronics,240,1,240,Emma Singh,Los Angeles,Gift Card,Cancelled
+ORD0647,28-02-2016,Sofa,Home,1145,1,1145,Ava Martinez,New York,Credit Card,Completed
+ORD0648,11-07-2014,Necklace,Accessories,275,4,1100,Mason Wong,Miami,Debit Card,Pending
+ORD0649,24-12-2020,Laptop,Electronics,1540,1,1540,Sophia Hernandez,Phoenix,Amazon Pay,Completed
+ORD0650,07-05-2012,Smartwatch,Electronics,310,2,620,Lucas Garcia,Seattle,Gift Card,Cancelled
+ORD0651,20-10-2018,T-Shirt,Clothing,52,3,156,Isabella Kim,Dallas,Credit Card,Completed
+ORD0652,03-03-2015,Jeans,Clothing,76,1,76,Jacob Patel,Atlanta,Debit Card,Pending
+ORD0653,16-08-2017,Blender,Home,138,2,276,Olivia Chen,Chicago,Amazon Pay,Completed
+ORD0654,29-01-2013,Smartphone,Electronics,920,1,920,Noah Lopez,Houston,Gift Card,Cancelled
+ORD0655,12-06-2019,Headphones,Electronics,245,5,1225,Emma Nguyen,Los Angeles,Credit Card,Completed
+ORD0656,25-11-2011,Sofa,Home,1155,1,1155,Ava Ramirez,New York,Debit Card,Pending
+ORD0657,08-04-2016,Laptop,Electronics,1550,1,1550,Mason Singh,Miami,Amazon Pay,Completed
+ORD0658,21-09-2014,Necklace,Accessories,280,1,280,Sophia Patel,Phoenix,Gift Card,Cancelled
+ORD0659,04-02-2020,Smartwatch,Electronics,315,3,945,Lucas Wong,Seattle,Credit Card,Completed
+ORD0660,17-07-2012,T-Shirt,Clothing,53,1,53,Mia Garcia,Dallas,Debit Card,Pending
+ORD0661,30-12-2018,Jeans,Clothing,77,4,308,James Kim,Atlanta,Amazon Pay,Completed
+ORD0662,13-05-2015,Blender,Home,140,1,140,Isabella Martinez,Boston,Gift Card,Cancelled
+ORD0663,26-10-2017,Smartphone,Electronics,930,2,1860,Jacob Hernandez,Chicago,Credit Card,Completed
+ORD0664,09-03-2013,Headphones,Electronics,250,2,500,Olivia Lopez,Denver,Debit Card,Pending
+ORD0665,22-08-2019,Sofa,Home,1165,2,2330,Noah Chen,Houston,Amazon Pay,Completed
+ORD0666,05-01-2011,Necklace,Accessories,285,1,285,Emma Patel,Los Angeles,Gift Card,Cancelled
+ORD0667,18-06-2016,Laptop,Electronics,1560,1,1560,Ava Nguyen,New York,Credit Card,Completed
+ORD0668,01-11-2014,Smartwatch,Electronics,320,1,320,Mason Garcia,Miami,Debit Card,Pending
+ORD0669,14-04-2012,T-Shirt,Clothing,54,2,108,Sophia Kim,Phoenix,Amazon Pay,Completed
+ORD0670,27-09-2020,Jeans,Clothing,78,3,234,Lucas Singh,Seattle,Gift Card,Cancelled
+ORD0671,10-02-2018,Blender,Home,142,5,710,Isabella Ramirez,Dallas,Credit Card,Completed
+ORD0672,23-07-2015,Smartphone,Electronics,940,1,940,Jacob Wong,Atlanta,Debit Card,Pending
+ORD0673,06-12-2017,Necklace,Accessories,290,2,580,Olivia Patel,Chicago,Amazon Pay,Completed
+ORD0674,19-05-2013,Headphones,Electronics,255,1,255,Noah Martinez,Houston,Gift Card,Cancelled
+ORD0675,02-10-2019,Sofa,Home,1175,1,1175,Emma Hernandez,Los Angeles,Credit Card,Completed
+ORD0676,15-03-2011,Laptop,Electronics,1570,1,1570,Ava Lopez,New York,Debit Card,Pending
+ORD0677,28-08-2016,Smartwatch,Electronics,325,4,1300,Mason Chen,Miami,Amazon Pay,Completed
+ORD0678,11-01-2014,T-Shirt,Clothing,55,1,55,Sophia Nguyen,Phoenix,Gift Card,Cancelled
+ORD0679,24-06-2020,Jeans,Clothing,79,2,158,Lucas Kim,Seattle,Credit Card,Completed
+ORD0680,07-11-2012,Blender,Home,144,3,432,Mia Singh,Dallas,Debit Card,Pending
+ORD0681,20-04-2018,Smartphone,Electronics,950,1,950,James Garcia,Atlanta,Amazon Pay,Completed
+ORD0682,03-09-2015,Necklace,Accessories,295,1,295,Isabella Patel,Boston,Gift Card,Cancelled
+ORD0683,16-02-2017,Headphones,Electronics,260,3,780,Jacob Ramirez,Chicago,Credit Card,Completed
+ORD0684,29-07-2011,Sofa,Home,1185,1,1185,Olivia Wong,Denver,Debit Card,Pending
+ORD0685,12-12-2019,Laptop,Electronics,1580,2,3160,Noah Singh,Houston,Amazon Pay,Completed
+ORD0686,25-05-2013,Smartwatch,Electronics,330,1,330,Emma Kim,Los Angeles,Gift Card,Cancelled
+ORD0687,08-10-2016,T-Shirt,Clothing,56,4,224,Ava Chen,New York,Credit Card,Completed
+ORD0688,21-03-2014,Jeans,Clothing,80,1,80,Mason Patel,Miami,Debit Card,Pending
+ORD0689,04-08-2020,Blender,Home,146,2,292,Sophia Lopez,Phoenix,Amazon Pay,Completed
+ORD0690,17-01-2012,Smartphone,Electronics,960,3,2880,Lucas Martinez,Seattle,Gift Card,Cancelled
+ORD0691,30-06-2018,Laptop,Electronics,1590,1,1590,Isabella Hernandez,Dallas,Credit Card,Completed
+ORD0692,13-09-2015,Smartwatch,Electronics,335,2,670,Jacob Garcia,Atlanta,Debit Card,Pending
+ORD0693,26-04-2017,T-Shirt,Clothing,57,1,57,Olivia Nguyen,Chicago,Amazon Pay,Completed
+ORD0694,09-11-2013,Jeans,Clothing,81,5,405,Noah Wong,Houston,Gift Card,Cancelled
+ORD0695,22-02-2019,Blender,Home,148,1,148,Emma Ramirez,Los Angeles,Credit Card,Completed
+ORD0696,05-07-2011,Smartphone,Electronics,970,1,970,Ava Singh,New York,Debit Card,Pending
+ORD0697,18-12-2016,Headphones,Electronics,265,2,530,Mason Kim,Miami,Amazon Pay,Completed
+ORD0698,01-05-2014,Sofa,Home,1195,1,1195,Sophia Patel,Phoenix,Gift Card,Cancelled
+ORD0699,14-10-2020,Necklace,Accessories,300,3,900,Lucas Chen,Seattle,Credit Card,Completed
+ORD0700,27-03-2012,Laptop,Electronics,1600,1,1600,Mia Wong,Dallas,Debit Card,Pending
